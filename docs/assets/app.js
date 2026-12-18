@@ -19,17 +19,44 @@ const CITIES = {
   },
   ghasthys: {
     name: "Ghasthys", region: "Terras esquecidas · cidade espectral", accent: "#5d806f",
-    lead: "Em Ghasthys, os prédios sobreviveram aos habitantes. A cidade guarda seus mortos, seus erros e uma memória que não aceita desaparecer.",
-    atmosphere: "Mistério sobrenatural", conflict: "Maldição e memória",
-    heroes: [["Darian, Seris e Nilo", "Três viajantes", "A primeira equipe a entrar na cidade esquecida; precisam distinguir ameaça, pedido de ajuda e lembrança."], ["Rhea", "Nova comitiva · guerreira rúnica", "Uma das quatro novas heroínas que chegam depois da primeira missão para conter as fissuras deixadas pelos resquícios do Necromante."], ["Selene", "Nova comitiva · clériga alquimista", "Integra a segunda equipe e estabiliza feridos, runas e espíritos sem confundir cura com esquecimento."], ["Toren", "Nova comitiva · rastreador veterano", "Lê as mudanças da neblina e conduz a nova equipe pelas catacumbas, onde os sinais do Necromante ainda se repetem."], ["Maeron", "Nova comitiva · guardião das runas", "Quarto integrante da nova equipe, responsável por reconhecer e selar as anomalias que continuam abertas sob a cidade."], ["Os espíritos conscientes", "Vozes de Ghasthys", "Nem todos os mortos desejam atacar; alguns lutam para preservar a verdade do desastre."]],
-    npcs: [["Mestres do antigo ritual", "Arcanistas do passado", "Tentaram moldar forças adormecidas e condenaram a população à prisão espectral."], ["Sobreviventes", "Exilados", "Carregam para fora das muralhas versões fragmentadas do dia em que a cidade morreu."], ["Habitantes aprisionados", "Memória coletiva", "Suas almas permanecem ligadas às pedras, repetindo dores e lembranças."]]
+    lead: "Depois da queda de Spectra, Ghasthys reabre por setores para seus moradores espectrais. Lina e os poucos viajantes vivos cruzam as ruas liberadas pelo Conselho.",
+    atmosphere: "Mistério sobrenatural", conflict: "Maldição, memória e reabertura",
+    heroes: [
+      ["Elara Rain", "Guardiã espectral das Ruínas", "Patrulhava os portões na primeira expedição. Na reabertura, acompanha a circulação e vigia a divisa entre as ruas liberadas e as que ainda oferecem risco."],
+      ["Selene", "Clériga alquimista de passagem", "Volta a Ghasthys para a vistoria das Amoreiras depois de enfrentar Spectra com a segunda comitiva. Usa sua experiência com runas e espíritos no resgate de Tomé."],
+      ["Lina", "Mensageira viva", "Levou a carta à casa verde em A correspondência da neblina. Na reabertura, reconhece um endereço que sumiu do mapa."],
+      ["Darian, Seris e Nilo", "Primeira comitiva", "Os três viajantes frustraram os planos do Necromante e deixaram a cidade com o Coração de Sombras."],
+      ["Rhea", "Guerreira rúnica", "Integrou a segunda comitiva enviada para conter as fissuras e enfrentou Spectra na Câmara do Abismo."],
+      ["Toren", "Rastreador veterano", "Leu as mudanças na neblina durante a segunda expedição pelas catacumbas."],
+      ["Maeron", "Guardião das runas", "Especialista em reconhecer e selar as anomalias encontradas pela segunda comitiva."]
+    ],
+    npcs: [
+      ["Ilda", "Escrivã espectral do Conselho", "Organiza a vistoria e ajuda Lina a recuperar no registro os endereços que ficaram de fora do mapa provisório."],
+      ["Ada", "Moradora espectral", "Mora na casa verde e guarda no degrau a última carta que recebeu de Breno."],
+      ["Tomé", "Aprendiz espectral", "Conhece a cantaria do bairro e acaba preso numa lembrança das Amoreiras que começa a tomar a voz e as feições dele."],
+      ["Lorde Arcturus", "Líder do Conselho na primeira expedição", "Recebeu a primeira comitiva e exigiu respeito aos espíritos antes de permitir a travessia."],
+      ["Mestres do antigo ritual", "Arcanistas do passado", "Tentaram moldar forças adormecidas e condenaram a população à prisão espectral."],
+      ["Sobreviventes", "Exilados fora das muralhas", "Guardam versões fragmentadas do dia em que a cidade morreu."],
+      ["Habitantes aprisionados", "Memória coletiva", "Permanecem ligados às ruas, aos objetos e às pessoas de que se lembram."]
+    ]
   },
   glacius: {
     name: "Glacius", region: "Cordilheira do norte · reino de gelo", accent: "#5689a9",
-    lead: "Dez cristais guardam ecos de um deus-dragão. Quando todos são corrompidos, três viajantes atravessam reinos quebrados para impedir que a malícia desperte algo maior.",
-    atmosphere: "Jornada épica", conflict: "Dez cristais corrompidos",
-    heroes: [["Dain", "Guerreiro", "Força inabalável que sustenta a expedição quando cada cristal transforma o terreno e seus guardiões."], ["Nara", "Escriba", "Conhecimento, leitura e memória permitem compreender os ecos antes de tentar purificá-los."], ["Elian", "Mago", "Sente o fluxo mágico dos cristais e reconhece quando a força bruta alimentaria a corrupção."]],
-    npcs: [["Crystalix", "Entidade corruptora", "Malícia de origem incerta que distorce os dez ecos da alma do deus-dragão."], ["Rei Midas", "Soberano amaldiçoado", "A tirania avarenta o transforma em prisioneiro de um reino feito de ouro e perda."], ["Guardiões dos ecos", "Adversários", "Cada domínio manifesta uma forma particular da corrupção."]]
+    lead: "Com os dez ecos purificados, Glacius voltou a usar suas rotas e galerias. Os invernos continuam severos, e os moradores cuidam das portas, dos canais de degelo e dos pequenos cristais que aquecem a cidade.",
+    atmosphere: "Jornada épica e reconstrução", conflict: "Inverno e recuperação das galerias",
+    heroes: [
+      ["Dain", "Guerreiro", "Sustentou a expedição dos dez ecos. Na terceira torre, usa a força e o escudo para manter a comporta aberta na medida certa."],
+      ["Nara", "Escriba", "Estudou os ecos durante a purificação. De volta às galerias, consulta as plantas antigas e distingue uma resposta humana da repetição do cristal."],
+      ["Elian", "Mago", "Lê a circulação da magia nos cristais. Usa calor localizado para liberar a saída de ar da terceira torre."]
+    ],
+    npcs: [
+      ["O vendedor e os netos", "Moradores da galeria norte", "Em Três toques no gelo, os netos aprendem a usar as duas portas. Na terceira torre, aprendem também a esperar pela resposta."],
+      ["Ema e Silas", "Trabalhadores da manutenção", "Inspecionam a segunda porta e ficam presos na câmara quando o ferrolho congela."],
+      ["A cozinheira de Glacius", "Moradora da galeria", "Contou a Bento como dividiu o casaco numa nevasca. Na terceira torre, traz caldo e mantas para os trabalhadores resgatados."],
+      ["Crystalix", "Guardião de cristal", "Corrompeu os dez ecos e foi libertado da corrupção ao fim da jornada de Dain, Nara e Elian."],
+      ["Rei Midas", "Soberano amaldiçoado", "A tirania avarenta o transforma em prisioneiro de um reino feito de ouro e perda."],
+      ["Guardiões dos ecos", "Adversários da jornada", "Cada domínio manifestou uma forma particular da corrupção."]
+    ]
   },
   califa: {
     name: "Califa", region: "Deserto meridional · antiga Vera Cruz", accent: "#a45232",
@@ -91,38 +118,43 @@ const CHRONICLE_ART = {
 const HOTMART_FALLBACK_URL = "https://historias-digitais-ilustradas.hotmart.host/hqs-pagas";
 const ILLUSTRATED_EDITIONS = {
   eldor: {
-    access: "public",
     editions: [
       { title: "O Colapso do Aether", pdf: "assets/pdfs/eldor-colapso-aether.pdf?v=5" },
       { title: "O Peso da Luz", pdf: "assets/pdfs/eldor-peso-da-luz.pdf?v=1" }
     ]
   },
   celestria: {
-    access: "public",
     editions: [
       { title: "As Sombras de Celestria", pdf: "assets/pdfs/celestria-sombras.pdf" },
       { title: "A Coroa e as Correntes", pdf: "assets/pdfs/celestria-coroa-correntes.pdf" }
     ]
   },
   dustcreek: {
-    access: "public",
     editions: [
       { title: "A Crônica de DuskCreek", pdf: "assets/pdfs/duskcreek-cronica.pdf" },
       { title: "O Preço do Retorno", pdf: "assets/pdfs/duskcreek-preco-retorno.pdf" }
     ]
   },
   sylvaris: {
-    access: "public",
     editions: [
       { title: "O Lamento de Sylvaris", pdf: "assets/pdfs/sylvaris-lamento.pdf" },
       { title: "Além do Véu", pdf: "assets/pdfs/sylvaris-alem-do-veu.pdf" }
     ]
   },
-  dustywood: { access: "premium", editions: [{ title: "Sussurros em DustyWood", purchaseUrl: "https://pay.hotmart.com/H106190297T?off=jbct8sfw&hotfeature=51" }] },
-  ghasthys: { access: "premium", editions: [{ title: "A Cidade dos Espectros", purchaseUrl: "https://pay.hotmart.com/V106299624T?off=bunazun0&hotfeature=51" }] },
-  glacius: { access: "premium", editions: [{ title: "Os Dez Ecos do Dragão", purchaseUrl: "https://pay.hotmart.com/Q106190674R?off=qosror76&hotfeature=51" }] },
+  dustywood: { editions: [{ title: "Sussurros em DustyWood", purchaseUrl: "https://pay.hotmart.com/H106190297T?off=jbct8sfw&hotfeature=51" }] },
+  ghasthys: {
+    editions: [
+      { title: "A Cidade dos Espectros", purchaseUrl: "https://pay.hotmart.com/V106299624T?off=bunazun0&hotfeature=51" },
+      { title: "A Rua dos Nomes Riscados", pdf: "assets/pdfs/ghasthys-rua-dos-nomes-riscados.pdf?v=vertical-20261218" }
+    ]
+  },
+  glacius: {
+    editions: [
+      { title: "Os Dez Ecos do Dragão", purchaseUrl: "https://pay.hotmart.com/Q106190674R?off=qosror76&hotfeature=51" },
+      { title: "O Calor da Terceira Torre", pdf: "assets/pdfs/glacius-calor-da-terceira-torre.pdf?v=vertical-20261218" }
+    ]
+  },
   califa: {
-    access: "premium",
     editions: [
       { title: "O Trono de Sangue de Califa", purchaseUrl: "https://pay.hotmart.com/J107177004O?off=2d1mekur&hotfeature=51" },
       { title: "As Cinzas de Vera Cruz", purchaseUrl: "https://pay.hotmart.com/H107744749M?off=btb7a2rz&hotfeature=51" }
@@ -190,23 +222,19 @@ function distributeExpansionParagraphs(paragraphs, additions) {
 }
 
 function illustratedStoryButton(cityId, storyIndex) {
-  const collection = ILLUSTRATED_EDITIONS[cityId];
-  const edition = collection?.editions[storyIndex];
-  if (!collection || !edition) return "";
-  if (collection.access === "public") {
+  const edition = ILLUSTRATED_EDITIONS[cityId]?.editions[storyIndex];
+  if (!edition) return "";
+  if (edition.pdf) {
     return `<button class="illustrated-cta" type="button" data-open-pdf="${storyIndex}"><span aria-hidden="true">▣</span> Ler edição ilustrada</button>`;
   }
   return `<button class="illustrated-cta illustrated-cta--premium" type="button" data-open-store="${cityId}" data-edition-index="${storyIndex}"><span aria-hidden="true">✦</span> Conhecer edição ilustrada</button>`;
 }
 
-function publicPdfReader(cityId, selectedIndex = 0) {
-  const collection = ILLUSTRATED_EDITIONS[cityId];
-  const editions = collection?.editions || [];
+function publicPdfReader(cityId, editions, selectedIndex = 0) {
   if (!editions.length) return "";
-  const safeIndex = Math.max(0, Math.min(selectedIndex, editions.length - 1));
-  const selected = editions[safeIndex];
+  const selected = editions.find(edition => edition.index === selectedIndex) || editions[0];
   return `<div class="illustrated-intro"><p class="eyebrow">Leitura gratuita</p><h2>Edições ilustradas de ${CITIES[cityId].name}</h2><p>Leia o PDF completo sem sair do site. Você também pode abrir em tela cheia ou baixar uma cópia para ler depois.</p></div>
-    <div class="edition-selector" role="group" aria-label="Edições ilustradas disponíveis">${editions.map((edition, index) => `<button type="button" class="edition-selector__item${index === safeIndex ? " is-active" : ""}" data-select-pdf="${index}" aria-pressed="${index === safeIndex}"><span>Crônica ${index + 1}</span><strong>${edition.title}</strong></button>`).join("")}</div>
+    <div class="edition-selector" role="group" aria-label="Edições ilustradas disponíveis">${editions.map((edition) => `<button type="button" class="edition-selector__item${edition === selected ? " is-active" : ""}" data-select-pdf="${edition.index}" aria-pressed="${edition === selected}"><span>Crônica ${edition.index + 1}</span><strong>${edition.title}</strong></button>`).join("")}</div>
     <div class="illustrated-book-reader" data-pdf-viewer data-pdf="${selected.pdf}">
       <div class="pdf-reader__actions pdf-reader__actions--outside"><a href="${selected.pdf}" target="_blank" rel="noopener" aria-label="Abrir ${selected.title} em uma nova aba">Abrir PDF completo ↗</a><a href="${selected.pdf}" download>Baixar PDF</a></div>
       <section class="pdf-reader pdf-reader--book" aria-label="Livro ilustrado: ${selected.title}" data-book-reader>
@@ -221,15 +249,17 @@ function publicPdfReader(cityId, selectedIndex = 0) {
     </div>`;
 }
 
-function premiumEditionPanel(cityId) {
-  const editions = ILLUSTRATED_EDITIONS[cityId]?.editions || [];
-  return `<section class="premium-edition"><span class="premium-edition__mark" aria-hidden="true">✦</span><p class="eyebrow">Edição ilustrada premium</p><h2>As crônicas de ${CITIES[cityId].name} também ganharam imagens</h2><p>O blog continua disponível gratuitamente em sua versão completa e detalhada. A edição ilustrada é uma alternativa para quem prefere acompanhar a história como uma HQ digital e quer apoiar a produção das próximas crônicas.</p><ul class="premium-edition__products">${editions.map((edition, index) => `<li><span>${edition.title}</span><button class="button button--store" type="button" data-open-store="${cityId}" data-edition-index="${index}">Ver na Hotmart ↗</button></li>`).join("")}</ul><small>Você verá um aviso antes de sair do site.</small></section>`;
+function premiumEditionPanel(cityId, editions) {
+  if (!editions.length) return "";
+  return `<section class="premium-edition"><span class="premium-edition__mark" aria-hidden="true">✦</span><p class="eyebrow">Edição ilustrada premium</p><h2>As crônicas de ${CITIES[cityId].name} também ganharam imagens</h2><p>O blog continua disponível gratuitamente em sua versão completa e detalhada. A edição ilustrada é uma alternativa para quem prefere acompanhar a história como uma HQ digital e quer apoiar a produção das próximas crônicas.</p><ul class="premium-edition__products">${editions.map((edition) => `<li><span>${edition.title}</span><button class="button button--store" type="button" data-open-store="${cityId}" data-edition-index="${edition.index}">Ver na Hotmart ↗</button></li>`).join("")}</ul><small>Você verá um aviso antes de sair do site.</small></section>`;
 }
 
 function renderIllustratedPanel(cityId, selectedIndex = 0) {
-  const collection = ILLUSTRATED_EDITIONS[cityId];
-  el("panel-ilustradas").innerHTML = collection?.access === "public" ? publicPdfReader(cityId, selectedIndex) : premiumEditionPanel(cityId);
-  if (collection?.access === "public") requestAnimationFrame(mountCurrentPdfReader);
+  const editions = (ILLUSTRATED_EDITIONS[cityId]?.editions || []).map((edition, index) => ({ ...edition, index }));
+  const publicEditions = editions.filter(edition => edition.pdf);
+  const premiumEditions = editions.filter(edition => edition.purchaseUrl);
+  el("panel-ilustradas").innerHTML = publicPdfReader(cityId, publicEditions, selectedIndex) + premiumEditionPanel(cityId, premiumEditions);
+  if (publicEditions.length) requestAnimationFrame(mountCurrentPdfReader);
 }
 
 function openStoreDialog(cityId, editionIndex = 0) {
@@ -265,9 +295,9 @@ function renderCity(id) {
   const article = [];
   const nav = [];
   cityStories.forEach((story, storyIndex) => {
-    const [artSrc, artAlt] = CHRONICLE_ART[id] || [];
+    const [artSrc, artAlt] = story.art || CHRONICLE_ART[id] || [];
     const art = artSrc ? `<figure class="story-illustration"><img src="${artSrc}" alt="${artAlt}" width="1440" height="810" loading="lazy" decoding="async"></figure>` : "";
-    article.push(`<header class="story-header"><span class="volume-label">Crônica ${storyIndex + 1}</span><h2>${story.title}</h2><p class="story-deck">${STORY_DECKS[story.title] || "Uma crônica de Aurelia."}</p>${illustratedStoryButton(id, storyIndex)}${art}</header>`);
+    article.push(`<header class="story-header"><span class="volume-label">Crônica ${storyIndex + 1}</span><h2>${story.title}</h2><p class="story-deck">${story.deck || STORY_DECKS[story.title] || "Uma crônica de Aurelia."}</p>${illustratedStoryButton(id, storyIndex)}${art}</header>`);
     story.chapters.forEach((chapter, chapterIndex) => {
       const chapterId = `${slug(story.title)}-${chapterIndex + 1}`;
       nav.push(`<button type="button" data-chapter="${chapterId}">${storyIndex + 1}.${chapterIndex + 1} ${chapter.title}</button>`);

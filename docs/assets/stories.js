@@ -905,6 +905,7 @@ window.AURELIA_STORIES = [
     "city": "califa",
     "title": "As Cinzas de Vera Cruz",
     "volume": "Volume III",
+    "art": ["assets/chronicles/califa-cinzas-de-vera-cruz.webp", "A comitiva das Sete Casas leva carroças de mantimentos rumo às muralhas de Califa sob colunas de fumaça"],
     "chapters": [
       {
         "title": "As Sete Casas",
@@ -997,6 +998,7 @@ window.AURELIA_STORIES = [
     "city": "celestria",
     "title": "A Coroa e as Correntes",
     "volume": "Volume III",
+    "art": ["assets/chronicles/celestria-coroa-e-correntes.webp", "A rainha Isabel Wrynn ergue uma barreira no salão do trono contra as correntes escarlates dos obeliscos"],
     "chapters": [
       {
         "title": "Terra de abundância",
@@ -1089,6 +1091,7 @@ window.AURELIA_STORIES = [
     "city": "dustcreek",
     "title": "O Preço do Retorno",
     "volume": "Volume III",
+    "art": ["assets/chronicles/duskcreek-preco-do-retorno.webp", "Kael se esconde atrás de uma rocha e observa DuskCreek ocupada, com o observatório danificado ao fundo"],
     "chapters": [
       {
         "title": "O povoado tranquilo",
@@ -1181,6 +1184,7 @@ window.AURELIA_STORIES = [
     "city": "sylvaris",
     "title": "Além do Véu",
     "volume": "Volume III",
+    "art": ["assets/chronicles/sylvaris-alem-do-veu.webp", "Maelis, Dagna, Theron e Varkesh encontram uma fenda astral entre as raízes da Árvore-Mundo"],
     "chapters": [
       {
         "title": "Sob a Árvore-Mundo",
@@ -1273,6 +1277,7 @@ window.AURELIA_STORIES = [
     "city": "eldor",
     "title": "O Peso da Luz",
     "volume": "Volume III",
+    "art": ["assets/chronicles/eldor-peso-da-luz.webp", "Iria e Mirela examinam uma bomba de Aether na oficina de Eldor, entre ferramentas e caixotes de suprimentos"],
     "chapters": [
       {
         "title": "O que podemos oferecer",
@@ -1347,6 +1352,170 @@ window.AURELIA_STORIES = [
           "Mirela ficou em Eldor para acompanhar a recuperação do braço. Pela janela da enfermaria, viu um aprendiz interromper o fluxo antes de abrir uma bomba. Reconheceu o gesto e voltou a descansar. Aquele reparo não precisava de sua presença, e pela primeira vez isso lhe trouxe alívio.",
           "Orin acompanhou a saída de uma nova carroça de equipamentos civis. Soren conferiu os registros com os operadores que seguiriam para Vera Cruz. No portão, havia uma cópia disponível para consulta. Antes de partir, o condutor pediu que um aprendiz testasse outra vez o freio.",
           "À noite, Eldrin encontrou Iria encerrando o turno. Algumas cúpulas permaneceriam apagadas até a reposição dos cristais. Nos bairros baixos, as bombas funcionavam. Ela entregou o relatório e fechou a oficina. Além das muralhas, outra cidade aprenderia a cuidar da mesma luz; entre as duas, agora havia nomes, registros e compromissos."
+        ]
+      }
+    ]
+  },
+  {
+    "city": "ghasthys",
+    "title": "A Rua dos Nomes Riscados",
+    "deck": "Quando Ghasthys reabre uma rua para seus moradores espectrais, Lina precisa resgatar um aprendiz de uma lembrança que começa a apagar o nome dele.",
+    "art": ["assets/chronicles/ghasthys-amoreiras.webp?v=soleira", "Lina ilumina o degrau para guiar o fantasma de Tomé até a porta verde, onde Ada o espera"],
+    "chapters": [
+      {
+        "title": "Pedras emprestadas",
+        "paragraphs": [
+          "Na manhã da reabertura, Ghasthys acendeu os lampiões de uma rua inteira. A névoa se demorou nas janelas, mas dava para ver de uma esquina à outra. Desde a queda de Spectra, o Conselho liberava aos poucos o retorno dos espectros a suas casas. Aos vivos, concedia passagem para visitas e vistorias. Lina se inscreveu para o primeiro percurso de entrega. Naquela manhã, o som de suas botas atravessou a rua sem que outro passo lhe respondesse.",
+          "A primeira carta já estava no destino fazia dias. Lina ergueu a pedra junto ao degrau da porta verde e tirou o envelope. Faltava um pedaço da dobra. A moradora apareceu atrás do batente, apertando um xale que nunca se molhava.",
+          "— Pode ler de novo?",
+          "Lina abriu o papel. «Mãe, cheguei bem. Volto quando o inverno passar.» A velha pediu que deixasse a carta sob a pedra. Era ali que Breno, seu filho, olhava primeiro quando chegava. Quando tentou ajeitar a beirada do envelope, a ponta dos dedos passou direto pelo papel. Lina ajeitou por ela.",
+          "Dois operários espectrais conversavam junto à bancada de vistoria no começo da rua. Lina abriu o mapa sobre a madeira. Ilda, a escrivã do Conselho, inclinou-se para ler. Lina enxergava o desenho das pedras da calçada através da barra do vestido dela. A rua aparecia no mapa como uma linha marcada «trecho A». O poço do quarteirão seguinte continuava fechado e aquela era a única entrada liberada.",
+          "— Trecho A é o nome que a gente vai pôr nas cartas? — perguntou Lina.",
+          "— É o único que cabe na folha que me deram hoje — respondeu Ilda. — Se eu esperar pelo mapa definitivo, ninguém entra neste mês.",
+          "Elara Rain esperava junto à primeira curva, com a alabarda espectral em pé. A guardiã patrulhara os portões na chegada da primeira comitiva. Agora acompanhava as famílias que voltavam a circular. Tinha pedido que a equipe da vistoria amarrasse fitas claras nas curvas, onde a neblina mais confundia o caminho.",
+          "— As fitas marcam a rua aberta — disse Elara a Lina. — Se sumirem na névoa, volta pela última que você viu.",
+          "Tomé guiava a montagem do arco provisório. Fora aprendiz de cantaria naquela rua e ainda usava o avental de trabalho. Mostrou a Lina os riscos que tinham raspado da última peça. Pareciam algarismos de uma casa. Havia dezenas de batentes desmontados na pilha do Conselho. Quando Tomé apontou o número, a ponta do dedo se perdeu na pedra até a primeira junta.",
+          "Selene, de volta à cidade para a vistoria, pousou os frascos perto da soleira. Enquanto aguardava a procedência dos blocos, chamou Lina à vitrine mais próxima. Atrás do vidro, a lembrança de um morador varria o mesmo palmo de piso. Debaixo da vassoura, a poeira continuava lisa. As botas de Lina já tinham deixado duas marcas do lado de fora.",
+          "— Se não deixa marca, olha duas vezes antes de seguir — disse Selene.",
+          "Da porta verde, Ada contou a Tomé que naquela rua até o padeiro tinha apelido. O aprendiz respondeu que, se o arco ficasse de pé, talvez inventassem um bom para ele. Mostrou a Selene onde a peça precisava encostar. Ela empurrou o bloco, que já estava apoiado na madeira. Tomé ergueu o malho de névoa por hábito. A pancada que Lina ouviu veio da pedra assentando.",
+          "No vão do arco apareceu uma rua com vitrines inteiras, telhados alinhados e um pano branco pendurado à altura do rosto. Tomé reconheceu o remendo. Era o pano da oficina onde tinha aprendido a talhar pedra. Nenhum dos fios tocava no arco. Ele estendeu o braço para afastá-lo e cruzou a soleira.",
+          "— Tomé, espera! — gritou Selene.",
+          "Ele sumiu com o malho na mão. Bem mais adiante, do fundo de uma rua que até um instante atrás não existia, veio a voz dele.",
+          "— Eu já passei por aqui."
+        ]
+      },
+      {
+        "title": "A rua sem saída",
+        "paragraphs": [
+          "Tomé foi na direção da porta mais próxima e voltou à vitrine. Reconheceu uma lasca no vidro, bem na altura dos olhos. Tentou pela outra calçada. O pano sacudiu uma vez, a janela acendeu, e a mesma lasca apareceu de novo. Chamou por Lina. Da oficina, ouviu a própria voz repetir o chamado com o atraso de uma batida.",
+          "Do lado de fora, Selene destampou um frasco e aproximou o vidro das juntas do arco. A mistura se abriu em três fios verdes, cada qual inclinado para uma das pedras. Lina se agachou perto da soleira. As únicas pegadas na poeira iam até onde ela mesma tinha parado. Do outro lado, só via o pano e as vitrines.",
+          "— Não foram buscar três pedras quaisquer — disse Selene. — Foram buscar três batentes. Essas casas ainda têm um lugar pra onde voltar.",
+          "Ilda suspendeu a reabertura. Elara caminhou até a última fita e chamou os operários e os vizinhos que ainda rondavam o arco. — Quem passou da fita, volta comigo. — Selene pediu que deixassem o arco de pé enquanto Tomé estivesse lá dentro. Se derrubassem as pedras, podiam perder a única passagem até ele. O mestre de obras indicou a Lina e Selene onde firmar o apoio de madeira. Ainda estavam junto à escora quando se ouviu um arranhão demorado.",
+          "Uma viga da estrutura provisória tinha cedido e atravessado a abertura. A ponta raspou nas pedras do outro lado e levantou poeira. Tomé ouviu a voz que o chamava da oficina desde que entrara. Desta vez, chamou-o de aprendiz. Tomé abriu a boca para dizer seu nome e levou tempo demais para encontrá-lo. Antes que conseguisse, mais uma porta o devolveu à vitrine.",
+          "Lina ergueu o lampião e mandou que ele seguisse a luz. O aprendiz saiu da sombra por um instante. Uma corrente de ar apagou a chama, e três fachadas tomaram o mesmo espaço. Tomé voltou a chamar, desta vez de trás de um vidro. Selene viu Lina preparar a corda.",
+          "— Você entra e vai parar nas mesmas portas — disse. — Primeiro a gente precisa saber onde vai puxar.",
+          "Ada deu um passo para fora. A névoa desfez a ponta do xale e começou a puxar seus fios de luz na direção do arco. Lina pediu que ela recuasse. Assim que Ada voltou ao batente, o xale recuperou a forma. Ela indicou a altura do degrau com a mão.",
+          "— Antes do arco, a gente tinha nome na rua. O padeiro ficava na esquina. A minha é a casa dezoito.",
+          "Lina voltou ao envelope. Até aquela manhã, tinha olhado mais vezes para o conteúdo da carta do que para o lado do selo. O número ainda se lia. Ao lado, alguém desenhara o ramo de uma árvore. A velha disse que Breno o colocava em toda carta para o carteiro não confundir a rua. Ilda se lembrou de ter visto a mesma marca nos papéis recolhidos na Cripta do Silêncio."
+        ]
+      },
+      {
+        "title": "Os endereços de baixo",
+        "paragraphs": [
+          "Lina abriu o registro velho que Ilda mandara buscar. A umidade tinha levado parte da tinta. Restavam os números e um ramo desenhado ao lado de algumas casas. Lina pôs o envelope ao lado do livro. A ponta do ramo dobrava para a esquerda nos dois papéis. Ilda reconheceu o nome de Ada na linha do número dezoito e indicou a linha para Lina.",
+          "— Rua das Amoreiras — leu Lina. — Dezoito.",
+          "A névoa saiu do arco e virou para a porta verde. Do outro lado, Tomé viu o degrau aparecer. Chegou a estender a mão antes que a porta certa voltasse a se misturar com as outras. Lina leu o endereço de novo. O corredor se manteve aberto por três badaladas do relógio da rua. Tomé demoraria mais para chegar.",
+          "— Se ele enxergar o caminho e tiver alguém pra seguir, pode dar — disse Selene. — Você fala o endereço de lá. Eu fico com a corda.",
+          "Antes de partir, Lina devolveu a carta para debaixo da pedra. Ada perguntou se ela sabia o que devia ler sem o envelope. Lina recitou o endereço. A velha soltou o batente, procurou o papel com a mão e logo se lembrou de que já não podia pegá-lo. Desta vez, ficou satisfeita só de saber onde estava.",
+          "Do outro lado do arco, o chão parecia estar na mesma altura. A primeira bota de Lina desceu um palmo a mais e bateu forte. Ela segurou o lampião perto do chão. O segundo passo encontrou pedra. A sola deixou na poeira uma marca que permaneceu quando as fachadas mudaram de lugar.",
+          "— Procura minhas marcas — disse Lina.",
+          "Uma fachada apareceu junto dela. Por um instante, pareceu que havia alguém atendendo na loja. O avental era igual ao de Tomé. Lina viu que o vidro tinha a lasca e chamou pelo aprendiz. Ele respondeu de trás do balcão. Tinha erguido o malho como se fosse começar a trabalhar. Lina esperou que ele baixasse a ferramenta antes de chamar de novo.",
+          "— Eu só ia tirar o pano.",
+          "— Eu sei. Olha pra mim.",
+          "Lina pediu que ele dissesse o próprio nome. Tomé demorou, mas respondeu com a voz que ela ouvira na rua. O contorno dos dedos, que já se confundia com o avental da figura do vidro, voltou a ficar nítido. O rapaz mostrou onde a viga tinha raspado o chão. Fez sinal para uma porta acesa. Lina baixou o lampião. A pegada dela terminava antes daquela soleira. Se estivessem certos, a saída teria um degrau torto e uma pedra pequena do lado de fora.",
+          "A corda mexeu no quadril de Lina. Do lado de fora, Selene avisou ao mestre que os dois já tinham se encontrado. A madeira da escora gemeu. Lina ergueu a voz para que Ada também pudesse ouvir.",
+          "— Rua das Amoreiras, dezoito!",
+          "Primeiro apareceu o degrau. A porta veio atrás. Por cima, numa altura que mal dava para passar abaixado, a viga desceu mais um pouco."
+        ]
+      },
+      {
+        "title": "Pela soleira",
+        "paragraphs": [
+          "Quando Tomé passou pelas marcas de Lina, a oficina chamou de novo. Por um instante, ele se virou com o malho erguido, pronto para repetir o reparo. Lina baixou o lampião até a altura da sola da bota. — Segue a minha luz. — Ele abriu a mão. O malho virou névoa antes de tocar a pedra.",
+          "Na rua de fora, Selene firmou uma bota contra a laje e tomou a folga da corda. Ada esperava junto ao batente verde. — Tomé! Aqui! — Ele olhou na direção da voz e viu o degrau torto. Lina passou primeiro, curvada sob a madeira. Bateu o joelho na calçada e virou o lampião para a soleira. Tomé saiu na direção da luz. A manga se desfez por um instante. Já do lado de Ada, voltou a tomar forma.",
+          "A viga quebrou atrás de Lina. O pedaço maior ficou do lado da vitrine, visível pela abertura que diminuía entre as três fachadas. Selene chamou os operários pelo nome para conferir as respostas do lado de fora. Tomé se acomodou junto ao degrau, com a barra do avental pairando sobre a calçada. Perguntou se já podiam falar sem atrair outra porta.",
+          "— Pode — disse Lina. — Mas se for pra me agradecer, espera eu recuperar o fôlego.",
+          "Com a orientação do mestre, Lina e Selene retiraram as três pedras reaproveitadas. A cada peça que saía, os telhados de névoa se afastavam uns dos outros. A última vitrine perdeu a luz. Tomé reconheceu a poça do outro lado do arco. Tinha passado por cima dela tantas vezes que sabia de memória onde terminava a calçada.",
+          "Ilda ficou algum tempo olhando as colunas de peso e tamanho do inventário. Pediu a Selene que separasse as peças por endereço. Até que cada pedra pudesse ser identificada, nenhuma seria usada em outra entrada. Tomé indicou qual bloco novo caberia na passagem e apontou a altura do degrau. Queria deixar espaço suficiente para Ada ver o número da casa do outro lado da rua.",
+          "Quando a rua ficou quieta, Lina sentou junto de Ada. Disse que o homem da vitrine parecia conhecer as casas. Talvez ele pudesse contar quais letreiros pertenciam a cada porta. Ada riu e avisou que o padeiro guardava pelo menos três versões da história de como tinha chegado ali.",
+          "— A gente anota as três — respondeu Lina.",
+          "No fim da tarde, Tomé voltou à bancada para ajudar a conferir a altura do degrau. Ao apoiar a mão na beirada, viu o malho reaparecer entre seus dedos. Ficou olhando para ele até ouvir Lina perguntar por onde devia começar. Tomé mostrou o ponto na soleira, abriu a mão e deixou a ferramenta se desfazer outra vez. Foi mais fácil daquela vez."
+        ]
+      },
+      {
+        "title": "O mapa de quem fica",
+        "paragraphs": [
+          "A rua reabriu alguns dias depois. Elara manteve as fitas no limite do trecho vistoriado. No quarteirão seguinte, os poços continuavam cercados. Do lado das Amoreiras, Tomé mostrou o degrau novo a um vizinho. Os dois passaram por cima dele. Só Lina, chegando logo atrás com a bolsa de cartas, fez soar a pedra.",
+          "Elara trouxe os moradores espectrais até a mesa de Ilda. Eles lembravam quem morava em cada casa e onde ficavam os batentes antes da obra. Ilda conferia os relatos com o registro, e Lina anotava os endereços. Quando surgiam duas respostas para a mesma peça, Selene pedia que descrevessem o quintal e a distância até o poço. As pedras que ficaram sem endereço foram devolvidas à Cripta do Silêncio com as anotações.",
+          "Ada decidiu que queria recuperar o número na soleira. Tomé mostrou a Lina quais algarismos da caixa se pareciam com os de antes. Ela pôs os dois lado a lado na pedra. O primeiro estava gasto nas bordas. Ada pediu aquele mesmo, porque era parecido com o de antes e dava para ler da rua.",
+          "Lina recebeu o novo mapa na hora da primeira entrega. Tinha um traço curto indicando o poço interditado, um espaço para o que ainda esperava vistoria e o nome da rua no lugar do trecho A. Desta vez acertou a primeira porta sem precisar olhar a altura do degrau. Depois voltou à casa verde com uma folha nova dobrada na bolsa.",
+          "— Se quiser, posso escrever uma resposta — disse a Ada, olhando o envelope sob a pedra.",
+          "Ada ainda não sabia para onde mandar uma resposta. Sentou perto dela para contar de onde o filho saíra. Quando a rua era viva, uma mulher vendia doce na esquina e guardava as cascas para as crianças. Foi ela quem ensinou Ada a ler os números das casas, mostrando o mesmo algarismo em soleiras diferentes. Lina perguntou se ela lembrava o nome da vendedora.",
+          "— Eu lembro de como ela me chamava. Pode começar por aí?",
+          "Lina abriu a folha nova, e as duas ficaram mais um pouco no degrau. Antes de ir embora, Lina conferiu a dobra do envelope antigo. A pedra ainda o cobria bem. No dia seguinte, viria com a bolsa um pouco mais leve. Queria sobrar espaço para um caderno."
+        ]
+      }
+    ]
+  },
+  {
+    "city": "glacius",
+    "title": "O Calor da Terceira Torre",
+    "deck": "No primeiro inverno depois da purificação, Nara, Dain e Elian seguem três batidas até uma galeria que esfriou com gente lá dentro.",
+    "art": ["assets/chronicles/glacius-terceira-torre.webp?v=comporta", "Dain segura a corda da comporta, Nara acompanha a água pela canaleta e Elian derrete o gelo da grade"],
+    "chapters": [
+      {
+        "title": "O primeiro frio",
+        "paragraphs": [
+          "No primeiro inverno depois da purificação, os caçadores voltaram a enxergar as estacas da trilha, e a água corria de novo pelos canais junto à muralha. Na galeria norte, as lojas abriam cedo sob os cristais de aquecimento. Eram pedras menores, instaladas nas paredes para aquecer as passagens. O vendedor comemorava deixando os fregueses largarem as luvas no balcão para contar as moedas.",
+          "Os netos se revezavam nas portas. A de fora dava para a nevasca. A de dentro separava a câmara do corredor das lojas. O avô os ensinara a dar três toques para pedir passagem e a esperar alguém responder do outro lado. Se as duas portas abrissem juntas, a neve chegava ao balcão. Naquela manhã, a menina pôs a vassoura na mão do irmão depois que ele abriu antes da resposta.",
+          "Quando Nara chegou com Dain e Elian, o vendedor estava usando as próprias luvas. Apontou para a porta mais interna da galeria, bordada de gelo na parte de baixo. Ema e Silas, dois trabalhadores da manutenção, tinham deixado o saco de ferramentas no balcão e descido para examinar a segunda tranca. Faltava uma hora para o almoço. Eles já deviam ter voltado havia tempo suficiente para escolher a melhor mesa.",
+          "Uma hora antes, do lado de dentro da câmara, Ema tinha visto água atravessar o sulco da tranca. Chamou Silas, que já estava virando o ferrolho para experimentar. A lâmina entrou na madeira e ficou presa. A água se espalhou nos dois lados da peça e começou a engrossar em gelo. O caminho para a rua era a outra porta. Ema abriu o postigo pequeno da madeira e viu neve contra o batente. Se abrissem para sair, teriam de enfrentar a nevasca e deixariam os corredores do bairro expostos. Fechou o postigo de novo e chamou por ajuda.",
+          "Do lado da loja, Dain experimentou a tranca sem forçar. A alavanca poderia levar a peça inteira, mas o corredor ficaria aberto ao vento pelo restante da manhã. Elian aproximou a mão de um cristal de aquecimento instalado na parede. Retirou os dedos depressa. A pedra ainda tinha calor. Nara trouxe a lanterna mais para baixo e viu um fio de água parado onde a tranca devia correr.",
+          "— Se a galeria esfriou com o cristal funcionando, tem calor em algum lugar — disse ela.",
+          "Nara bateu três vezes, no mesmo ritmo que o vendedor ensinava aos netos. O pequeno cristal de aquecimento respondeu com um clarão curto a cada batida. Dain ia bater de novo quando Nara levantou a mão para segurá-lo. Agachou junto ao batente e aproximou a orelha da madeira. Muito depois do último clarão, veio um toque fraco perto do chão. A luz da pedra ficou firme.",
+          "— Essa veio de baixo — disse Nara. — Tem alguém lá."
+        ]
+      },
+      {
+        "title": "Resposta sem reflexo",
+        "paragraphs": [
+          "Do outro lado, Ema tinha batido com os nós dos dedos. Silas estava sentado junto à parede, puxando o couro da própria bota para ver se ela ainda o deixava dobrar o pé. Ema o chamou pelo nome e perguntou se conseguia apoiar a sola. Ele respondeu que conseguia sentir o calcanhar. A voz saiu mais baixa do que ela esperava.",
+          "O vendedor levou as crianças para perto do braseiro e lhes entregou duas canecas vazias. Queria que ficassem onde a luz alcançava as duas portas. Dain perguntou se havia outro caminho até a câmara. O velho se lembrou de uma grade atrás das prateleiras, por onde os lapidadores passavam para acertar a saída dos cristais menores. Já não via ninguém usar a escada havia anos.",
+          "Nara encontrou a planta da torre no fundo do caderno, atrás de um levantamento das estacas da trilha. Uma linha curta ligava a loja a uma sala de serviço acima do corredor. Não havia seta. Ela virou o papel até o arco desenhado ficar na mesma direção das prateleiras. Então o vendedor deslocou uma caixa e abriu a grade. Dain passou pela abertura com o ombro de lado, deixando o escudo junto ao balcão.",
+          "À medida que subiam, o ar aquecia. No alto da escada, Elian passou a luva perto do teto e viu gotas grossas caindo da pedra. Havia uma camada de vapor presa pouco acima das cabeças deles. Do outro lado de um postigo pequeno, Nara viu o piso da câmara e os trabalhadores. Ema estava de pé. Silas tinha parado de mexer na bota para poupar as mãos.",
+          "Dain passou uma manta pelo postigo. Ema a pegou e a enrolou em volta de Silas. Disse a ele que podia xingar enquanto mexia os dedos, desde que continuasse mexendo. Dessa vez ouviram os dois rirem, um mais baixo que o outro.",
+          "Nara olhou o vão por onde a manta tinha descido. Ele mal permitia a passagem de seus ombros. Entre subir com os dois trabalhadores por ali e manter a porta interna inteira, a segunda opção ainda parecia mais segura. Precisavam desmanchar o gelo que travava o ferrolho e impedir que mais água chegasse ao sulco.",
+          "Elian tocou a borda da saída de ar com a ponta do cajado. Usou pouco calor. Uma gota caiu da grade para a beirada, correu por um sulco e apareceu de novo sobre o batente. Nara viu o caminho inteiro do vidro lateral.",
+          "— Para. A água voltou pra tranca.",
+          "Lá embaixo, Ema avisou que uma nova faixa de gelo já selava o lado de dentro. Elian recolheu o cajado. Nara abriu o desenho de novo e começou a procurar o lugar onde a água devia ter virado."
+        ]
+      },
+      {
+        "title": "O caminho da água",
+        "paragraphs": [
+          "A planta antiga mostrava uma saída lateral abaixo da grade. A parede da galeria seguia reta no desenho; na torre de verdade, havia um remendo de pedra mais nova na beirada. Nara passou a unha pela dobra do papel e enxergou uma segunda linha, desenhada num nível mais baixo que a primeira. Era um desvio voltado para a encosta, longe das portas. A reforma tinha coberto o começo da primeira canaleta. A outra ainda podia existir.",
+          "Pela janela, a faixa de gelo mostrava o caminho atual da água. O degelo descia da muralha diretamente por cima da saída de ar. Ao congelar, fechava a grade. O ar aquecido pelos cristais ficava retido no alto da galeria. A água que condensava no interior voltava pelo batente e prendia a tranca. Elian tinha conseguido derreter uma borda pequena. Se derretesse tudo pelo mesmo lado, acabaria jogando mais água sobre o ferrolho.",
+          "Dain descobriu a comporta de manutenção levantando o lampião. O mecanismo ainda tinha uma corda presa ao contrapeso, mas uma das peças se apoiava numa base esmaltada de gelo. Se abrissem a comporta inteira, a rajada entraria por cima, desceria para a câmara e pegaria os dois trabalhadores. Nara olhou novamente o mapa. Precisavam de uma abertura curta para Elian soltar a água, tempo suficiente para guiá-la pelo desvio.",
+          "Mais abaixo, ao longo de um sulco escondido sob neve recente, Dain encontrou o começo da canaleta antiga. Pôs a ponta da luva para dentro e a tirou seca. O próprio vento tinha mantido parte do desvio limpo. Quando voltou para a grade, trouxe o escudo que deixara na loja. Tentou calçar a peça por baixo do suporte do contrapeso. Ainda escorregava alguns dedos. Pegou um pano de feltro do corrimão e colocou ao alcance de Nara, caso a base andasse.",
+          "Nara chamou Ema pelo postigo. Pediu que ficassem do lado que tinha mais pedra e menos vento. Ema guiou Silas para junto de uma pilastra baixa. Ele queria apoiar o braço inteiro nela, mas a manga grudava. Ema firmou a manta entre os dois e disse que, se ele dormisse, perderia o chá que devia pagar.",
+          "Do alto, Nara ouviu a risada e guardou a planta. Avisaria Dain assim que a rajada diminuísse. Na base da escada, a fumaça da lanterna se inclinava numa direção. No postigo, o vapor pendia para outra. A diferença mostrou a ela o instante em que a força do vento afrouxou.",
+          "Dain segurou a corda. Elian abaixou o cajado até encostar na grade.",
+          "— Agora — disse Nara."
+        ]
+      },
+      {
+        "title": "Um palmo de neve",
+        "paragraphs": [
+          "Dain levantou a comporta um palmo. A neve entrou numa fita fina e acabou contra a pedra acima do postigo. Elian aqueceu a grade por baixo, de forma que a primeira água corresse longe da lanterna e em direção à canaleta. Nara vigiava o desvio com um braço apoiado na janela. Por alguns segundos, o som da água vencendo o gelo foi mais baixo que o da corda.",
+          "Então o escudo deslizou um pouco sob o contrapeso. A abertura cresceu. Veio uma rajada mais forte que a primeira, e a luz dobrou para dentro da galeria. Dain plantou as botas e retomou o peso na corda. Nara empurrou o feltro com um pedaço de madeira para firmar a base. O apoio parou de andar. Dain baixou a comporta até a marca do primeiro palmo.",
+          "Elian deixou uma camada de cada vez ceder. A água acertou a ponta da canaleta, passou pelo desvio e correu para o lado de fora do acesso. Nara viu o primeiro fio desaparecer pela encosta. Chamou os dois, sem tirar os olhos do caminho da água. Elian não conseguiu ver a curva de onde estava e esperou o segundo aviso antes de apagar a luz quente do cajado.",
+          "Lá embaixo, o vapor saiu do teto aos poucos. Com a saída desobstruída, o ar voltou a circular pela galeria. Perto do chão, o cristal de aquecimento enfim amoleceu o gelo preso no ferrolho. Ema esperou a água parar de pingar no batente antes de testar a tranca. Silas conseguiu mexer um dos dedos do pé e avisou que o próximo estalo seria mesmo do gelo. O dedo dele, por enquanto, só tinha feito doer.",
+          "Dain baixou a comporta e recuperou o escudo. Nara desceu pela escada de serviço. Quando chegou à segunda porta, tirou uma luva, deu os três toques e esperou. Elian ficou olhando o cristal, que repetiu o som como antes. Dessa vez, além do eco da pedra, vieram três batidas firmes da câmara, depois de uma pausa. Ele respirou fundo ao ouvir a última.",
+          "— Agora pode abrir — disse Dain.",
+          "O ferrolho tirou do sulco uma tira de gelo fino. Nara segurou Ema pelo cotovelo. Juntas, alcançaram o braço livre de Silas. Dain o ajudou a chegar ao batente, onde o trabalhador pediu um instante para testar o pé. A primeira passada saiu curta. A segunda foi inteira. Quando o vendedor abriu a porta da loja, os quatro já podiam andar sozinhos."
+        ]
+      },
+      {
+        "title": "O tempo de esperar",
+        "paragraphs": [
+          "O vendedor fechou a porta mais distante enquanto a cozinheira da galeria trazia caldo e uma manta seca. Usava ainda o avental azul com que servira Bento e lhe contara como emprestou o casaco numa nevasca. Desta vez, assentou as tigelas em frente ao braseiro e esperou Silas conseguir firmar a sua nas duas mãos. Ema lembrou que, mesmo depois do caldo, ele ainda lhe devia um chá. O rapaz tomou mais um gole e disse que acertariam as contas assim que o pé esquentasse.",
+          "No fim da tarde, Elian voltou a verificar a saída de ar. A grade tinha secado. A geada da janela formava uma película só do lado de fora. Embaixo, os trabalhadores do outro turno ajudavam Dain a desviar definitivamente a água para a canaleta lateral. Nara encontrou a parte do corredor em que o piso tinha ficado molhado pela primeira vez. Pediu que deixassem uma marca na pedra, ali mesmo, para a próxima vistoria. Era muito mais fácil encontrar o ponto a partir da sala de serviço do que observando a fachada da rua.",
+          "Ema colocou o mapa novo ao lado do velho. Indicou o postigo por onde tinha recebido a manta e sugeriu que houvesse um lampião pendurado sempre no mesmo lugar da galeria superior. Quem subisse já teria como enxergar a câmara e confirmar se havia gente lá embaixo. Nara acrescentou o postigo e a saída da água. Deixou uma linha separada para o procedimento na porta.",
+          "— E por que você ficou com a mão parada? — quis saber o vendedor. — Depois que bateu, você nem piscou.",
+          "— Eu tava esperando alguém responder.",
+          "O velho olhou para o cristal azul perto da soleira. Quando os primeiros peregrinos tinham aprendido a usar a galeria, ninguém esperava que uma pedra pudesse repetir os sinais de chegada. Agora ele distinguia o eco pelo clarão. Tinha ouvido as três primeiras batidas desde a loja. A quarta, bem mais fraca, só percebeu depois que Nara pediu silêncio.",
+          "Na manhã seguinte, a galeria abriu cedo. O vendedor enfim deixou as luvas no balcão. Um dos netos levantou a mão junto à porta interna para mostrar como era o toque. O outro ficou do lado de lá, encarregado de responder. Nara ouviu as três batidas, ajeitou as correias da bolsa e contou a pausa sem olhar o caderno.",
+          "A criança quase bateu de novo. O velho levantou um dedo, e os dois ficaram quietos. Da madeira veio uma batida curta e franca. O cristal permaneceu aceso do mesmo jeito. A criança abriu um sorriso. Desta vez, tinha ouvido a resposta inteira."
         ]
       }
     ]
