@@ -145,13 +145,13 @@ const ILLUSTRATED_EDITIONS = {
   ghasthys: {
     editions: [
       { title: "A Cidade dos Espectros", purchaseUrl: "https://pay.hotmart.com/V106299624T?off=bunazun0&hotfeature=51" },
-      { title: "A Rua dos Nomes Riscados", pdf: "assets/pdfs/ghasthys-rua-dos-nomes-riscados.pdf?v=vertical-20261218" }
+      { title: "A Rua dos Nomes Riscados", pdf: "assets/pdfs/ghasthys-rua-dos-nomes-riscados.pdf?v=alta-res-20261218" }
     ]
   },
   glacius: {
     editions: [
       { title: "Os Dez Ecos do Dragão", purchaseUrl: "https://pay.hotmart.com/Q106190674R?off=qosror76&hotfeature=51" },
-      { title: "O Calor da Terceira Torre", pdf: "assets/pdfs/glacius-calor-da-terceira-torre.pdf?v=vertical-20261218" }
+      { title: "O Calor da Terceira Torre", pdf: "assets/pdfs/glacius-calor-da-terceira-torre.pdf?v=alta-res-20261218" }
     ]
   },
   califa: {
