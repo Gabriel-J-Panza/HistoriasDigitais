@@ -141,7 +141,12 @@ const ILLUSTRATED_EDITIONS = {
       { title: "Além do Véu", pdf: "assets/pdfs/sylvaris-alem-do-veu.pdf" }
     ]
   },
-  dustywood: { editions: [{ title: "Sussurros em DustyWood", purchaseUrl: "https://pay.hotmart.com/H106190297T?off=jbct8sfw&hotfeature=51" }] },
+  dustywood: {
+    editions: [
+      { title: "Sussurros em DustyWood", purchaseUrl: "https://pay.hotmart.com/H106190297T?off=jbct8sfw&hotfeature=51" },
+      { title: "A Cheia das Portas", pdf: "assets/pdfs/dustywood-cheia-das-portas.pdf?v=2" }
+    ]
+  },
   ghasthys: {
     editions: [
       { title: "A Cidade dos Espectros", purchaseUrl: "https://pay.hotmart.com/V106299624T?off=bunazun0&hotfeature=51" },
