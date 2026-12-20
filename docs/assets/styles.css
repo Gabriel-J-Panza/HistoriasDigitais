@@ -142,6 +142,7 @@ a { color: inherit; }
 .empty-note { padding: 2rem; border-left: 3px solid var(--gold-dark); background: rgba(255,255,255,.3); }
 .illustrated-panel { grid-column: 2; min-width: 0; }
 .illustrated-intro { max-width: 710px; margin-bottom: 2rem; }
+.premium-edition + .illustrated-intro { margin-top: 3rem; }
 .illustrated-intro .eyebrow, .premium-edition .eyebrow { color: var(--rust); }
 .illustrated-intro h2, .premium-edition h2 { margin: .35rem 0 .8rem; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.06; font-weight: 400; }
 .illustrated-intro p:last-child { color: #6c5942; font-size: 1.05rem; }

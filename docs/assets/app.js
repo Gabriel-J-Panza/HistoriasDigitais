@@ -263,7 +263,10 @@ function renderIllustratedPanel(cityId, selectedIndex = 0) {
   const editions = (ILLUSTRATED_EDITIONS[cityId]?.editions || []).map((edition, index) => ({ ...edition, index }));
   const publicEditions = editions.filter(edition => edition.pdf);
   const premiumEditions = editions.filter(edition => edition.purchaseUrl);
-  el("panel-ilustradas").innerHTML = publicPdfReader(cityId, publicEditions, selectedIndex) + premiumEditionPanel(cityId, premiumEditions);
+  const premiumPanel = premiumEditionPanel(cityId, premiumEditions);
+  const publicPanel = publicPdfReader(cityId, publicEditions, selectedIndex);
+  const premiumFirst = cityId === "dustywood" || cityId === "glacius";
+  el("panel-ilustradas").innerHTML = premiumFirst ? premiumPanel + publicPanel : publicPanel + premiumPanel;
   if (publicEditions.length) requestAnimationFrame(mountCurrentPdfReader);
 }
 
@@ -392,7 +395,8 @@ el("panel-historias").addEventListener("click", event => {
     if (!cityId) return;
     renderIllustratedPanel(cityId, Number(pdfButton.dataset.openPdf));
     selectTab("ilustradas");
-    el("panel-ilustradas").scrollIntoView({ behavior: "smooth", block: "start" });
+    const panel = el("panel-ilustradas");
+    (panel.querySelector(".illustrated-intro") || panel).scrollIntoView({ behavior: "smooth", block: "start" });
     return;
   }
   const storeButton = event.target.closest("[data-open-store]");
